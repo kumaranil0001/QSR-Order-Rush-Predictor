@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export
+.next/
+out/
+
+# Environment & OS files
+.env
+.env*.local
+.DS_Store
+Thumbs.db
